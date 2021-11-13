@@ -84,3 +84,38 @@ venv = virtual environment module
 `alias python='python3'`
         `~/.scafffold/bin/python3`
 `(.scafffold) ec2-user:~/environment/scafffold (main) $ `
+
+
+## Push Code to Git Hub
+
+user:~/environment/scafffold (main) $ git status
+
+_(.scafffold) ec2-user:~/environment/scafffold (main) $ git status_
+_On branch main_
+_Your branch is up to date with 'origin/main'._
+
+_Untracked files:_
+  _(use "git add <file>..." to include in what will be committed)_
+        _MakeFile_
+        _hello.py_
+        _requirements.txt_
+        _test.py_
+        _test_hello.py_
+
+nothing added to commit but untracked files present (us
+git add * to add all untracked files
+
+
+Commit locally -- git commit -m "adding initial structure"
+
+(.scafffold) ec2-user:~/environment/scafffold (main) $ git config --global user.name "Bryan Claire"
+(.scafffold) ec2-user:~/environment/scafffold (main) $ git config --global user.email bryan.claire@gmail.com
+(.scafffold) ec2-user:~/environment/scafffold (main) $ 
+
+
+Ctrol O
+Ctrl V
+commit local
+
+
+git push
